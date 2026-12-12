@@ -16,8 +16,7 @@ A responsive QR code component built with HTML and CSS as part of a Frontend Men
     
 - Google Fonts (Outfit)
     
-- Responsive Design
-    
+
 
 ## Features
 
