@@ -27,21 +27,6 @@
 - Custom typography using Google Fonts.
     
 
-## What I Practiced
-
-- Structuring content using semantic HTML.
-    
-- Using CSS Flexbox for alignment and positioning.
-    
-- Understanding the difference between `justify-content` and `align-items`.
-    
-- Working with padding, margins, and gap.
-    
-- Using responsive widths with `max-width`.
-    
-- Managing typography and colors using CSS.
-    
-
 ## Live Demo
 
 [View Live Demo](https://hajerfathii.github.io/QR-Code-component/)
@@ -49,7 +34,3 @@
 ## Challenge
 
 [Frontend Mentor - QR Code Component](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H)
-
-## Author
-
-Hajer Fathi Imam
